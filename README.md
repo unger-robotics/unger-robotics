@@ -5,6 +5,8 @@ Ich warte und repariere Obusse und Dieselbusse und baue Roboter.
 ## Projekte
 
 - [amr-projekt](https://github.com/unger-robotics/amr-projekt): autonome mobile Roboterplattform mit ROS 2, ESP32-S3 und micro-ROS
+- [CAN_Lernpruefstand](https://github.com/unger-robotics/CAN_Lernpruefstand): CAN-Bus-Prüfstand für den Schreibtisch mit vier Knoten (BMS, Sensor, Aktor, Dashboard) auf einer selbst entworfenen KiCad-Platine; Schaltplan- und Layoutprüfung ohne Fehler, die Leiterplatten sind gefertigt und warten aufs Bestücken
+- [roboterarm](https://github.com/unger-robotics/roboterarm): Roboterarm mit vier Achsen, der Holzkegel per Kamera erkennen und sortieren soll; gemessen: Die Greiferspitze erreicht den Tisch nur auf einem schmalen Ring um die Drehachse
 - [c_algorithmen](https://github.com/unger-robotics/c_algorithmen): klassische Algorithmen in C, Schritt für Schritt animiert
 - [grundlagen-in-c](https://github.com/unger-robotics/grundlagen-in-c): Beispielprogramme zu den Grundlagen von C und C++
 
