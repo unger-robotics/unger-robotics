@@ -4,11 +4,12 @@ Ich warte und repariere Obusse und Dieselbusse und baue Roboter.
 
 ## Projekte
 
-- [amr-projekt](https://github.com/unger-robotics/amr-projekt): autonome mobile Roboterplattform mit ROS 2, ESP32-S3 und micro-ROS
-- [CAN_Lernpruefstand](https://github.com/unger-robotics/CAN_Lernpruefstand): CAN-Bus-Prüfstand für den Schreibtisch mit vier Knoten (BMS, Sensor, Aktor, Dashboard) auf einer selbst entworfenen KiCad-Platine; Schaltplan- und Layoutprüfung ohne Fehler, die Leiterplatten sind gefertigt und warten aufs Bestücken
-- [roboterarm](https://github.com/unger-robotics/roboterarm): Roboterarm mit vier Achsen, der Holzkegel per Kamera erkennen und sortieren soll; gemessen: Die Greiferspitze erreicht den Tisch nur auf einem schmalen Ring um die Drehachse
+- [amr-projekt](https://github.com/unger-robotics/amr-projekt): autonomer mobiler Roboter als Kfz-Modell im Kleinformat, mit ROS 2, ESP32-S3, micro-ROS und CAN-Bus
+- [CAN_Lernpruefstand](https://github.com/unger-robotics/CAN_Lernpruefstand): Lernprüfstand für den CAN-Bus mit vier Knoten (BMS, Sensor, Aktor, Dashboard) auf eigener Platine
+- [roboterarm](https://github.com/unger-robotics/roboterarm): Roboterarm mit vier Achsen und RC-Servos, Kinematik und Kamera mit OpenCV und ArUco
+- [mars-rover](https://github.com/unger-robotics/mars-rover): Firmware für den SunFounder GalaxyRVR in C++, mit Zustandsautomaten und PID-Regler
+- [selection-panel](https://github.com/unger-robotics/selection-panel): Bedienpult mit bis zu 100 Tastern und LEDs, ESP32-S3, Raspberry Pi 5 und Web-Dashboard
 - [c_algorithmen](https://github.com/unger-robotics/c_algorithmen): klassische Algorithmen in C, Schritt für Schritt animiert
-- [grundlagen-in-c](https://github.com/unger-robotics/grundlagen-in-c): Beispielprogramme zu den Grundlagen von C und C++
 
 ## Über mich
 
