@@ -5,7 +5,7 @@ Ich warte und repariere Obusse und Dieselbusse und baue Roboter.
 ## Projekte
 
 - [roboterarm](https://github.com/unger-robotics/roboterarm): Roboterarm mit vier Achsen und RC-Servos, Kinematik und Kamera mit OpenCV und ArUco
-- [amr-projekt](https://github.com/unger-robotics/amr-projekt): autonomer mobiler Roboter als Kfz-Modell im Kleinformat, mit ROS 2, ESP32-S3, micro-ROS und CAN-Bus
+- [amr-autonomy-lab](https://github.com/unger-robotics/amr-autonomy-lab): autonomer mobiler Roboter als Kfz-Modell im Kleinformat, mit ROS 2 Jazzy, ESP32-S3, micro-ROS und CAN-Bus
 - [CAN_Lernpruefstand](https://github.com/unger-robotics/CAN_Lernpruefstand): Lernprüfstand für den CAN-Bus mit vier Knoten (BMS, Sensor, Aktor, Dashboard) auf eigener Platine
 - [mars_rover](https://github.com/unger-robotics/mars_rover): Firmware für den SunFounder GalaxyRVR in C++, mit Zustandsautomaten und PID-Regler
 - [selection_panel](https://github.com/unger-robotics/selection_panel): Bedienpult mit bis zu 100 Tastern und LEDs, ESP32-S3, Raspberry Pi 5 und Web-Dashboard
