@@ -2,6 +2,8 @@
 
 Ich warte und repariere Obusse und Dieselbusse und baue Roboter.
 
+[Impressum](https://www.messlabor.cloud/impressum) · [Datenschutz](https://www.messlabor.cloud/datenschutz#github)
+
 ## Projekte
 
 - [roboterarm](https://github.com/unger-robotics/roboterarm): Roboterarm mit vier Achsen und RC-Servos, Kinematik und Kamera mit OpenCV und ArUco
