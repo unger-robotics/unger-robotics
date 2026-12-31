@@ -39,3 +39,7 @@ Rot markiert auf der Plakette das Gerät jeder Gruppe, zum Beispiel Klinge, Kett
 </details>
 
 <sub>Grafiken mit KI-Hilfe (Claude) erstellt, Idee und Auswahl von mir.</sub>
+
+Profiltext, Banner und Plakette bleiben vorbehalten. Eine sachliche Namensnennung ist möglich. [Zentrale Nutzungsrechte bei Messlabor](https://www.messlabor.cloud/nutzungsrechte) · [Lokale Projektregeln](LICENSE).
+
+[Lizenz](LICENSE) · [Nutzungsrechte](docs/nutzungsrechte.md) · [Drittlizenzen und KI-Mitwirkung](DRITTLIZENZEN.md)
